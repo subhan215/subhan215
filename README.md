@@ -8,10 +8,10 @@
 
 ## About Me
 
-- **Junior Software Engineer at Contour Software**, deployed to NorthStar Utility Solutions (Java, Angular, SQL Server)
+- **Junior Software Engineer at Contour Software**, deployed to NorthStar Utilities Solutions (Java, Angular, SQL Server)
 - Graduate of **FAST-NUCES, Karachi** — BS Computer Science (CGPA 3.55, multiple Dean's List honors)
 - Previously built **14 Python/FastAPI microservices** (auth + RBAC, workflow engine, Claude-powered AI agents, WebSocket gateway, event bus) deployed on Kubernetes
-- Pivoting toward **AI / ML Engineering and Forward Deployed Engineering**, building LLM systems where the model reads and deterministic code decides
+- Pivoting toward **AI / ML Engineering and Forward Deployed Engineering**
 - Experienced in API design, authentication, real-time systems, and event-driven architecture
 - Always open to **Software Engineering** roles, and actively exploring **AI Engineer / FDE** opportunities
 
@@ -19,7 +19,7 @@
 
 ## Experience
 
-- **Junior Software Engineer — Contour Software / NorthStar Utility Solutions** *(May 2026 – Present)*
+- **Junior Software Engineer — Contour Software / NorthStar Utilities Solutions** *(May 2026 – Present)*
   Full-stack delivery on enterprise utility software with Java (Jakarta/JAX-RS) REST APIs, Angular, and SQL Server. ~90% test coverage using Karate (API) and Cypress (E2E), plus dependency vulnerability remediation and CI quality gates.
 - **Associate Software Engineer — FlowMaster** *(Nov 2025 – Mar 2026)*
   Built a process automation platform from scratch: 14 FastAPI microservices incl. AI agent orchestration (Claude API), on Kubernetes with GitLab CI/CD.
