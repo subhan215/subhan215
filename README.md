@@ -8,7 +8,7 @@
 
 ## About Me
 
-- **Junior Software Engineer at Contour Software**, deployed to NorthStar Utilities Solutions (Java, Angular, SQL Server)
+- **Junior Software Engineer at Contour Software**, deployed to NorthStar Utilities Solutions (Java, Angular, SQL Server, Flutter, Fastify)
 - Graduate of **FAST-NUCES, Karachi** — BS Computer Science (CGPA 3.55, multiple Dean's List honors)
 - Previously built **14 Python/FastAPI microservices** (auth + RBAC, workflow engine, Claude-powered AI agents, WebSocket gateway, event bus) deployed on Kubernetes
 - Pivoting toward **AI / ML Engineering and Forward Deployed Engineering**
@@ -20,7 +20,7 @@
 ## Experience
 
 - **Junior Software Engineer — Contour Software / NorthStar Utilities Solutions** *(May 2026 – Present)*
-  Full-stack delivery on enterprise utility software with Java (Jakarta/JAX-RS) REST APIs, Angular, and SQL Server. ~90% test coverage using Karate (API) and Cypress (E2E), plus dependency vulnerability remediation and CI quality gates.
+  Full-stack delivery on enterprise utility software with Java (Jakarta/JAX-RS) REST APIs, Angular, and SQL Server, plus Flutter mobile and Node.js/Fastify backend work. ~90% test coverage using Karate (API) and Cypress (E2E), plus dependency vulnerability remediation and CI quality gates.
 - **Associate Software Engineer — FlowMaster** *(Nov 2025 – Mar 2026)*
   Built a process automation platform from scratch: 14 FastAPI microservices incl. AI agent orchestration (Claude API), on Kubernetes with GitLab CI/CD.
 - **Full Stack Developer — Techmile Solutions** *(Jun – Aug 2025)* · **Node.js Intern — Cyberstate** *(Sep – Oct 2025)*
@@ -54,9 +54,9 @@
 
 **Languages:** `Python` · `JavaScript` · `TypeScript` · `Java` · `C++` · `SQL`
 
-**Backend:** `Java (Jakarta EE / JAX-RS)` · `FastAPI` · `Node.js` · `Spring Boot`
+**Backend:** `Java (Jakarta EE / JAX-RS)` · `FastAPI` · `Node.js` · `Fastify` · `Spring Boot`
 
-**Frontend:** `Angular` · `Next.js` · `React.js` · `Tailwind CSS`
+**Frontend:** `Angular` · `Flutter` · `Next.js` · `React.js` · `Tailwind CSS`
 
 **AI / LLM:** `Claude API` · `Gemini API` · `Agent Orchestration` · `Prompt Engineering` · `Evals` · `Citation Verification`
 
