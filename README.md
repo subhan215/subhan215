@@ -45,7 +45,7 @@
   E-commerce platform with Next.js, TypeScript, Supabase, and Tailwind CSS.
   Admin panel, order system, reviews, Cloudinary image management, and email notifications.
 
-- **AirCash - Digital Financial Platform** *(Final Year Project)*
+- **AirCash** *(Final Year Project)*
   Backend with Spring Boot (Java). Secure transaction processing, wallet management APIs, and blockchain architecture for transaction verification.
 
 ---
