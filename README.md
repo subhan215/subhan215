@@ -1,23 +1,37 @@
 <h1 align="center">Hi there 👋, I'm Subhan Rangila</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=520&lines=Software+Engineer;Backend+%26+Microservices;Python+%7C+FastAPI+%7C+Node.js;Building+Systems+That+Scale" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=520&lines=Software+Engineer;AI%2FML+Engineer+in+the+Making;Backend+%26+Microservices;Java+%7C+Python+%7C+FastAPI+%7C+TypeScript" alt="Typing SVG" />
 </p>
 
 ---
 
 ## About Me
 
-- Software Engineer with production experience building backend systems, microservices, and full-stack applications
-- Final-year CS Undergraduate at **FAST-NUCES, Karachi** (CGPA 3.57)
+- **Junior Software Engineer at Contour Software**, deployed to NorthStar Utility Solutions (Java, Angular, SQL Server)
+- Graduate of **FAST-NUCES, Karachi** — BS Computer Science (CGPA 3.55, multiple Dean's List honors)
+- Previously built **14 Python/FastAPI microservices** (auth + RBAC, workflow engine, Claude-powered AI agents, WebSocket gateway, event bus) deployed on Kubernetes
+- Pivoting toward **AI / ML Engineering and Forward Deployed Engineering**, building LLM systems where the model reads and deterministic code decides
 - Experienced in API design, authentication, real-time systems, and event-driven architecture
-- Comfortable with Docker, CI/CD pipelines, and deploying across multiple environments
-- Strong foundations in OOP, DSA, system design, and database modeling
-- Open to **Software Engineering** roles
+- Always open to **Software Engineering** roles, and actively exploring **AI Engineer / FDE** opportunities
+
+---
+
+## Experience
+
+- **Junior Software Engineer — Contour Software / NorthStar Utility Solutions** *(May 2026 – Present)*
+  Full-stack delivery on enterprise utility software with Java (Jakarta/JAX-RS) REST APIs, Angular, and SQL Server. ~90% test coverage using Karate (API) and Cypress (E2E), plus dependency vulnerability remediation and CI quality gates.
+- **Associate Software Engineer — FlowMaster** *(Nov 2025 – Mar 2026)*
+  Built a process automation platform from scratch: 14 FastAPI microservices incl. AI agent orchestration (Claude API), on Kubernetes with GitLab CI/CD.
+- **Full Stack Developer — Techmile Solutions** *(Jun – Aug 2025)* · **Node.js Intern — Cyberstate** *(Sep – Oct 2025)*
 
 ---
 
 ## Featured Projects
+
+- **[Manufacturing Decision Copilot](https://github.com/subhan215/manufacturing-decision-copilot)** *(Sofstica Hackathon 2026)*
+  Evidence-grounded supplier shortlisting with TypeScript and Claude. The model reads, the code decides.
+  161 cited verdicts at 98.1% accuracy with 0 critical errors (vs. 12 for a rule-based baseline), mechanically verified citations with 0 hallucinated quotes, and a live what-if scenario engine that needs no model calls. [Demo video](https://youtu.be/PTRu_jYm4F0)
 
 - **[Bazaar - Inventory System](https://github.com/subhan215/bazaar_case_study_inventory_system)**
   Scalable backend with Node.js, PostgreSQL, Docker, and Redis.
@@ -40,13 +54,15 @@
 
 **Languages:** `Python` · `JavaScript` · `TypeScript` · `Java` · `C++` · `SQL`
 
-**Backend:** `FastAPI` · `Node.js` · `Spring Boot`
+**Backend:** `Java (Jakarta EE / JAX-RS)` · `FastAPI` · `Node.js` · `Spring Boot`
 
-**Frontend:** `Next.js` · `React.js` · `Tailwind CSS`
+**Frontend:** `Angular` · `Next.js` · `React.js` · `Tailwind CSS`
 
-**Databases:** `PostgreSQL` · `MongoDB` · `Redis`
+**AI / LLM:** `Claude API` · `Gemini API` · `Agent Orchestration` · `Prompt Engineering` · `Evals` · `Citation Verification`
 
-**DevOps & Tools:** `Docker` · `Git` · `GitLab CI/CD` · `Postman`
+**Databases:** `PostgreSQL` · `SQL Server` · `MongoDB` · `Redis` · `ArangoDB`
+
+**DevOps & Tools:** `Docker` · `Kubernetes` · `Maven` · `WildFly` · `Git` · `GitLab CI/CD` · `Cypress` · `Karate` · `Playwright` · `Postman`
 
 **Architecture:** `Microservices` · `Event-Driven` · `RBAC` · `Multi-Tenant` · `REST APIs` · `WebSocket`
 
