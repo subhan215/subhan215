@@ -13,7 +13,7 @@
 - Previously built **14 Python/FastAPI microservices** (auth + RBAC, workflow engine, Claude-powered AI agents, WebSocket gateway, event bus) deployed on Kubernetes
 - Pivoting toward **AI / ML Engineering and Forward Deployed Engineering**
 - Experienced in API design, authentication, real-time systems, and event-driven architecture
-- Always open to **Software Engineering** roles, and actively exploring **AI Engineer / FDE** opportunities
+- Always open to **Software Engineering** opportunities, and actively exploring **AI Engineer / FDE** opportunities
 
 ---
 
