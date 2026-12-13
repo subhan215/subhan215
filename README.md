@@ -58,7 +58,7 @@
 
 **Frontend:** `Angular` · `Flutter` · `Next.js` · `React.js` · `Tailwind CSS`
 
-**AI / LLM:** `Claude API` · `Gemini API` · `Agent Orchestration` · `Prompt Engineering` · `Evals` · `Citation Verification`
+**AI / LLM:** `Claude API` · `Gemini API` · `Agent Orchestration` · `Prompt Engineering`
 
 **Databases:** `PostgreSQL` · `SQL Server` · `MongoDB` · `Redis` · `ArangoDB`
 
